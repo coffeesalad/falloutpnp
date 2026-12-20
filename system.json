@@ -5,9 +5,9 @@
   "license": "LICENSE.md",
   "version": "0.1.0",
   "compatibility": {
-    "minimum": "11",
-    "verified": "11",
-    "maximum": "11"
+    "minimum": "14",
+    "verified": "14",
+    "maximum": "14"
   },
   "authors": [
     {
@@ -15,6 +15,9 @@
     },
     {
       "name": "Martin Bahniuk"
+    },
+    {
+      "name": "Carter Murray"
     }
   ],
   "esmodules": [
@@ -34,8 +37,8 @@
   "gridDistance": 1,
   "gridUnits": "m",
   "primaryTokenAttribute": "hp",
-  "url": "https://github.com/FedorFadeev/falloutpnp",
-  "manifest": "https://raw.githubusercontent.com/FedorFadeev/falloutpnp/main/system.json",
-  "download": "https://github.com/FedorFadeev/falloutpnp/archive/refs/heads/main.zip",
+  "url": "https://github.com/coffeesalad/falloutpnp",
+  "manifest": "https://raw.githubusercontent.com/coffeesalad/falloutpnp/main/system.json",
+  "download": "https://github.com/coffeesalad/falloutpnp/archive/refs/heads/main.zip",
   "initiative": "@sequence"
 }

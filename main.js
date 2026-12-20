@@ -24,14 +24,15 @@ Hooks.once('init', () => {
 
   CONFIG.Actor.documentClass = CustomActor
 
-  Items.unregisterSheet('core', ItemSheet)
-  Items.registerSheet('falloutpnp', CustomItemSheet, { types: ['custom'], makeDefault: true })
-  Items.registerSheet('falloutpnp', WeaponSheet, { types: ['weapon'] })
+  const DocumentSheetConfig = foundry.applications.DocumentSheetConfig;
+  DocumentSheetConfig.unregisterSheet(Item, "core", ItemSheet)
+  DocumentSheetConfig.registerSheet(Item, "falloutpnp", CustomItemSheet, {types: ['custom'], makeDefault: true})
+  DocumentSheetConfig.registerSheet(Item, "falloutpnp", WeaponSheet, { types: ['weapon'], makeDefault: true })
 
-  Actors.unregisterSheet('core', ActorSheet)
-  Actors.registerSheet('falloutpnp', EnemySheet, { types: ['enemy'], makeDefault: true })
-  Actors.registerSheet('falloutpnp', CharacterSheet, { types: ['character'], makeDefault: true })
-  // Actors.registerSheet("falloutpnp", NPCSheet, { makeDefault: true });
+  DocumentSheetConfig.unregisterSheet(Actor, "core", ActorSheet)
+  DocumentSheetConfig.registerSheet(Actor, "falloutpnp", CharacterSheet, {types: ['character'], makeDefault: true})
+  DocumentSheetConfig.registerSheet(Actor, "falloutpnp", EnemySheet, { types: ['enemy'], makeDefault: true })
+  // DocumentSheetConfig.registerSheet(Actor, "falloutpnp", NPCSheet, { makeDefault: true });
 
   preloadHandlebarsTemplates()
 })

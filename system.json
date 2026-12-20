@@ -4,6 +4,10 @@
   "description": "From Ukraine with love. Fallout PnP created by Jason Mical.",
   "license": "LICENSE.md",
   "version": "0.1.0",
+  "url": "https://github.com/coffeesalad/falloutpnp",
+  "manifest": "https://raw.githubusercontent.com/coffeesalad/falloutpnp/main/system.json",
+  "download": "https://github.com/coffeesalad/falloutpnp/archive/refs/heads/main.zip",
+  "primaryTokenAttribute": "attributes.hp",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
@@ -11,13 +15,15 @@
   },
   "authors": [
     {
+      "name": "Carter Murray",
+      "url": "https://github.com/coffeesalad",
+      "flags": {}
+    },
+    {
       "name": "Valasky Fedir Fadieiev"
     },
     {
       "name": "Martin Bahniuk"
-    },
-    {
-      "name": "Carter Murray"
     }
   ],
   "esmodules": [
@@ -76,12 +82,17 @@
         "htmlFields": [
           "details.description"
         ]
+      },
+      "custom": {
+        "htmlFields": [
+          "details.description"
+        ]
+      },
+      "consumable": {
+        "htmlFields": [
+          "details.description"
+        ]
       }
     }
-  },
-  "primaryTokenAttribute": "hp",
-  "url": "https://github.com/coffeesalad/falloutpnp",
-  "manifest": "https://raw.githubusercontent.com/coffeesalad/falloutpnp/main/system.json",
-  "download": "https://github.com/coffeesalad/falloutpnp/archive/refs/heads/main.zip",
-  "initiative": "@sequence"
+  }
 }

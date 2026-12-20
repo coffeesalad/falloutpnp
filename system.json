@@ -34,8 +34,51 @@
       "path": "lang/en.json"
     }
   ],
-  "gridDistance": 1,
-  "gridUnits": "m",
+  "grid": {
+    "distance": 1,
+    "units": "m"
+  },
+  "documentTypes": {
+    "Actor": {
+      "character": {
+        "htmlFields": [
+          "details.description"
+        ]
+      },
+      "npc": {
+        "htmlFields": [
+          "details.description"
+        ]
+      },
+      "vehicle": {
+        "htmlFields": [
+          "details.description"
+        ]
+      },
+      "trap": {
+        "htmlFields": [
+          "details.description"
+        ]
+      },
+      "party": {
+        "htmlFields": [
+          "details.description"
+        ]
+      }
+    },
+    "Item": {
+      "weapon": {
+        "htmlFields": [
+          "details.description"
+        ]
+      },
+      "armor": {
+        "htmlFields": [
+          "details.description"
+        ]
+      }
+    }
+  },
   "primaryTokenAttribute": "hp",
   "url": "https://github.com/coffeesalad/falloutpnp",
   "manifest": "https://raw.githubusercontent.com/coffeesalad/falloutpnp/main/system.json",

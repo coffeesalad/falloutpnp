@@ -4,7 +4,7 @@ import { CharacterSheetApp } from "./components/CharacterSheetApp";
 
 export class CharacterSheet extends foundry.applications.sheets.ActorSheetV2 {
   static DEFAULT_OPTIONS = {
-    classes: ["fvtt-ts-react-boilerplate", "sheet", "actor"],
+    classes: ["falloutpnp", "sheet", "actor"],
     position: { width: 600, height: 480 }
   };
 

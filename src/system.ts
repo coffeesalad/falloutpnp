@@ -9,7 +9,7 @@ Hooks.once("init", () => {
 
   foundry.applications.apps.DocumentSheetConfig.registerSheet(
     Actor,
-    "fvtt-ts-react-boilerplate",
+    "falloutpnp",
     CharacterSheet,
     {
       types: ["character"],
@@ -18,7 +18,7 @@ Hooks.once("init", () => {
   );
   foundry.applications.apps.DocumentSheetConfig.registerSheet(
     Item,
-    "fvtt-ts-react-boilerplate",
+    "falloutpnp",
     ItemSheet,
     {
       types: ["item"],

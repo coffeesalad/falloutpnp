@@ -1,98 +1,49 @@
 {
   "id": "falloutpnp",
-  "title": "Fallout PnP 2.0",
-  "description": "From Ukraine with love. Fallout PnP created by Jason Mical.",
-  "license": "LICENSE.md",
   "version": "0.1.0",
+  "title": "Fallout PnP 2.0",
   "url": "https://github.com/coffeesalad/falloutpnp",
-  "manifest": "https://raw.githubusercontent.com/coffeesalad/falloutpnp/main/system.json",
-  "download": "https://github.com/coffeesalad/falloutpnp/archive/refs/heads/main.zip",
-  "primaryTokenAttribute": "attributes.hp",
-  "compatibility": {
-    "minimum": "14",
-    "verified": "14",
-    "maximum": "14"
-  },
+  "description": "Fallout PnP created by Jason Mical.",
+  "license": "LICENSE.txt",
   "authors": [
     {
       "name": "Carter Murray",
       "url": "https://github.com/coffeesalad",
       "flags": {}
-    },
-    {
-      "name": "Valasky Fedir Fadieiev"
-    },
-    {
-      "name": "Martin Bahniuk"
     }
   ],
-  "esmodules": [
-    "main.js"
-  ],
-  "styles": [
-    "styles.css"
-  ],
-  "packs": [],
+  "esmodules": ["dist/system.mjs"],
+  "styles": ["dist/style.css"],
   "languages": [
     {
       "lang": "en",
       "name": "English",
-      "path": "lang/en.json"
+      "path": "lang/en.json",
+      "flags": {}
+    },
+    {
+      "lang": "fr",
+      "name": "Français",
+      "path": "lang/fr.json",
+      "flags": {}
     }
   ],
+  "documentTypes": {
+    "Actor": {
+      "character": {}
+    },
+    "Item": {
+      "item": {}
+    }
+  },
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "manifest": "",
+  "download": "",
   "grid": {
     "distance": 1,
     "units": "m"
-  },
-  "documentTypes": {
-    "Actor": {
-      "character": {
-        "htmlFields": [
-          "details.description"
-        ]
-      },
-      "npc": {
-        "htmlFields": [
-          "details.description"
-        ]
-      },
-      "vehicle": {
-        "htmlFields": [
-          "details.description"
-        ]
-      },
-      "trap": {
-        "htmlFields": [
-          "details.description"
-        ]
-      },
-      "party": {
-        "htmlFields": [
-          "details.description"
-        ]
-      }
-    },
-    "Item": {
-      "weapon": {
-        "htmlFields": [
-          "details.description"
-        ]
-      },
-      "armor": {
-        "htmlFields": [
-          "details.description"
-        ]
-      },
-      "custom": {
-        "htmlFields": [
-          "details.description"
-        ]
-      },
-      "consumable": {
-        "htmlFields": [
-          "details.description"
-        ]
-      }
-    }
   }
 }

@@ -1,18 +1,20 @@
 {
-  "falloutpnp": {
-    "attack": {
-      "unarmed": "unarmed",
-      "melee": "melee",
-      "lightGuns": "Light Guns",
-      "heavyGuns": "Heavy Guns",
-      "energyWeapon": "Energy Weapon",
-      "throwable": "Throwable"
+  "BOILERPLATE": {
+    "Attributes": {
+      "strength": "Strength",
+      "agility": "Agility",
+      "spirit": "Spirit"
     },
-    "weapon": {
-      "attackWith": "Attack with:",
-      "type": "Type",
-      "damage": "Damage",
-      "single": "Single"
+    "Sheet": {
+      "Biography": "Biography",
+      "Total": "Total",
+      "TotalMod": "Total mod",
+      "ChatPlaceholder": "Say something...",
+      "SendToChat": "Send to chat"
+    },
+    "Item": {
+      "Quantity": "Quantity",
+      "Description": "Description"
     }
   }
 }

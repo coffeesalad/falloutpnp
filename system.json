@@ -1,7 +1,7 @@
 {
   "id": "falloutpnp",
   "version": "0.1.0",
-  "title": "Fallout PnP 2.0",
+  "title": "Fallout PnP 4.0",
   "url": "https://github.com/coffeesalad/falloutpnp",
   "manifest": "https://raw.githubusercontent.com/coffeesalad/falloutpnp/main/system.json",
   "download": "https://github.com/coffeesalad/falloutpnp/archive/refs/heads/main.zip",
@@ -37,10 +37,19 @@
   ],
   "documentTypes": {
     "Actor": {
-      "character": {}
+      "character": {},
+      "npc": {},
+      "vehicle": {},
+      "trap": {}
     },
     "Item": {
-      "item": {}
+      "weapon": {},
+      "armor": {},
+      "ammo": {},
+      "consumable": {},
+      "gear": {},
+      "modification": {},
+      "cyberware": {}
     }
   },
   "grid": {

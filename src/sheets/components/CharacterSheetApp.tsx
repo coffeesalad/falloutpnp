@@ -8,12 +8,12 @@ export function CharacterSheetApp({ actor }: { actor: Actor.Implementation }) {
   const attrs = system.attributes;
   const [chatMessage, setChatMessage] = useState("");
 
-  const updateAttribute = (key: "strength" | "agility" | "spirit", value: number) => {
-    actor.update({ system: { attributes: { [key]: value } } });
+  const updateAttribute = (key: "strength" | "perception" | "endurance" | "charisma" | "intelligence" | "agility" | "luck", value: number) => {
+    actor.update({ system: { attributes: { [key]: value } } } as any);
   };
 
   const updateBiography = (value: string) => {
-    actor.update({ system: { biography: value } });
+    actor.update({ system: { biography: value } } as any);
   };
 
   const sendChatMessage = () => {
@@ -26,16 +26,16 @@ export function CharacterSheetApp({ actor }: { actor: Actor.Implementation }) {
   };
 
   // derived purely from current doc state — recomputed every render, no local state needed
-  const total = attrs.strength + attrs.agility + attrs.spirit;
-  const totalMod = modifier(attrs.strength) + modifier(attrs.agility) + modifier(attrs.spirit);
+  const total = attrs.strength + attrs.perception + attrs.endurance + attrs.charisma + attrs.intelligence + attrs.agility + attrs.luck;
+  const totalMod = modifier(attrs.strength) + modifier(attrs.perception) + modifier(attrs.endurance) + modifier(attrs.charisma) + modifier(attrs.intelligence) + modifier(attrs.agility) + modifier(attrs.luck);
 
   return (
     <div className={styles.sheet}>
       <h1>{actor.name}</h1>
       <div className={styles.attributes}>
-        {(["strength", "agility", "spirit"] as const).map((key) => (
+        {(["strength", "perception", "endurance", "charisma", "intelligence", "agility", "luck"] as const).map((key) => (
           <label className={styles.attributeLabel} key={key}>
-            {localize(`BOILERPLATE.Attributes.${key}`)}
+            {localize(`falloutpnp.Attributes.${key}`)}
             <input
               type="number"
               value={attrs[key]}
@@ -47,27 +47,27 @@ export function CharacterSheetApp({ actor }: { actor: Actor.Implementation }) {
       </div>
       <div className={styles.totals}>
         <span>
-          {localize("BOILERPLATE.Sheet.Total")}: {total}
+          {localize("falloutpnp.Sheet.Total")}: {total}
         </span>
         <span>
-          {localize("BOILERPLATE.Sheet.TotalMod")}: {fmtMod(totalMod)}
+          {localize("falloutpnp.Sheet.TotalMod")}: {fmtMod(totalMod)}
         </span>
       </div>
       <label className={styles.attributeLabel}>
-        {localize("BOILERPLATE.Sheet.Biography")}
+        {localize("falloutpnp.Sheet.Biography")}
         <textarea defaultValue={system.biography} onBlur={(e) => updateBiography(e.target.value)} />
       </label>
 
       <div className={styles.chatRow}>
         <input
           type="text"
-          placeholder={localize("BOILERPLATE.Sheet.ChatPlaceholder")}
+          placeholder={localize("falloutpnp.Sheet.ChatPlaceholder")}
           value={chatMessage}
           onChange={(e) => setChatMessage(e.target.value)}
           onKeyDown={(e) => e.key === "Enter" && sendChatMessage()}
         />
         <button type="button" onClick={sendChatMessage}>
-          {localize("BOILERPLATE.Sheet.SendToChat")}
+          {localize("falloutpnp.Sheet.SendToChat")}
         </button>
       </div>
     </div>

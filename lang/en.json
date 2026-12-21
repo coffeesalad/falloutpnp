@@ -2,8 +2,12 @@
   "falloutpnp": {
     "Attributes": {
       "strength": "Strength",
+      "perception": "Perception",
+      "endurance": "Endurance",
+      "charisma": "Charisma",
+      "intelligence": "Intelligence",
       "agility": "Agility",
-      "spirit": "Spirit"
+      "luck": "Luck"
     },
     "Sheet": {
       "Biography": "Biography",

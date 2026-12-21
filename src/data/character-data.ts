@@ -7,19 +7,43 @@ function defineSchema() {
         required: true,
         nullable: false,
         integer: true,
-        initial: 10
+        initial: 5
+      }),
+      perception: new fields.NumberField({
+        required: true,
+        nullable: false,
+        integer: true,
+        initial: 5
+      }),
+      endurance: new fields.NumberField({
+        required: true,
+        nullable: false,
+        integer: true,
+        initial: 5
+      }),
+      charisma: new fields.NumberField({
+        required: true,
+        nullable: false,
+        integer: true,
+        initial: 5
+      }),
+      intelligence: new fields.NumberField({
+        required: true,
+        nullable: false,
+        integer: true,
+        initial: 5
       }),
       agility: new fields.NumberField({
         required: true,
         nullable: false,
         integer: true,
-        initial: 10
+        initial: 5
       }),
-      spirit: new fields.NumberField({
+      luck: new fields.NumberField({
         required: true,
         nullable: false,
         integer: true,
-        initial: 10
+        initial: 5
       })
     })
   };

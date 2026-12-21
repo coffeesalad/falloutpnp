@@ -1,8 +1,8 @@
 import React from "react";
-import styles from "./ItemSheetApp.module.scss";
+import styles from "./AmmoSheetApp.module.scss";
 import { localize } from "../../i18n";
 
-export function ItemSheetApp({ item }: { item: Item.Implementation }) {
+export function AmmoSheetApp({ item }: { item: Item.Implementation }) {
   const system = item.system;
 
   const updateQuantity = (value: number) => {

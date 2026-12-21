@@ -1,8 +1,8 @@
 import React from "react";
 import { createRoot, type Root } from "react-dom/client";
-import { ItemSheetApp } from "./components/ItemSheetApp";
+import { AmmoSheetApp } from "./components/AmmoSheetApp";
 
-export class ItemSheet extends foundry.applications.sheets.ItemSheetV2 {
+export class AmmoSheet extends foundry.applications.sheets.ItemSheetV2 {
   static DEFAULT_OPTIONS = {
     classes: ["falloutpnp", "sheet", "item"],
     position: { width: 480, height: 360 }
@@ -21,7 +21,7 @@ export class ItemSheet extends foundry.applications.sheets.ItemSheetV2 {
   ) {
     const content = args[1];
     if (!this.#root) this.#root = createRoot(content);
-    this.#root.render(React.createElement(ItemSheetApp, { item: this.document }));
+    this.#root.render(React.createElement(AmmoSheetApp, { item: this.document }));
   }
 
   override async close(...args: Parameters<foundry.applications.sheets.ItemSheetV2["close"]>) {

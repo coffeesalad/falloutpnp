@@ -12,7 +12,7 @@ function defineSchema() {
   };
 }
 
-export class ItemData extends foundry.abstract.TypeDataModel<
+export class ArmorData extends foundry.abstract.TypeDataModel<
   ReturnType<typeof defineSchema>,
   Item.Implementation
 > {
